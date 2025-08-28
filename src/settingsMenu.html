@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SafeWatt - Ajustes</title>
+  <link rel="stylesheet" href="./css/safewatt.css">
+  <script src="./scripts/saveSettings.js" defer></script>
+</head>
+
+<body id="settings" class="sw-body">
+
+  <div class="sw-container">
+
+    <!-- Header -->
+    <div class="sw-header">
+      <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+          d="M13 10V3L4 14h7v7l9-11h-7z"></path>
+      </svg>
+      <h1>SafeWatt</h1>
+    </div>
+
+    <!-- Description -->
+    <p class="sw-alert-info text-center">
+      Configure a tensão da sua região para receber alertas precisos sobre produtos elétricos. Escolha a sua voltagem abaixo.
+    </p>
+
+    <!-- Success Message -->
+    <div id="savedConfirmation" class="sw-success">
+      Tensão salva com sucesso!
+    </div>
+
+    <!-- Voltage Selection -->
+    <div class="mb-6">
+      <label for="tensao" class="sw-label">Tensão da sua região</label>
+      <select id="tensao" class="sw-select">
+        <option value="110">110/127V</option>
+        <option value="220">220V</option>
+      </select>
+    </div>
+
+    <!-- Save Button -->
+    <button id="salvar" class="sw-button sw-button-primary">Salvar Configuração</button>
+
+    <!-- Info -->
+    <div class="sw-info">
+      <p>SafeWatt protege você ao comprar produtos elétricos, alertando sobre tensões incompatíveis.</p>
+      <a href="https://x.ai/safewatt-help" target="_blank" rel="noopener noreferrer">Saiba mais</a>
+    </div>
+
+    <!-- Footer -->
+    <div class="sw-footer">&copy; 2025 SafeWatt | @misakiix</div>
+
+  </div>
+
+</body>
+
+</html>

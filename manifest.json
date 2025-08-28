@@ -1,0 +1,34 @@
+{
+  "manifest_version": 3,
+  "name": "SafeWatt",
+  "description": "Analisa páginas de produtos e alerta sobre tensão incompatível.",
+  "version": "1.0.0",
+  "permissions": [
+    "storage",
+    "scripting"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "action": {
+    "default_icon": "/src/assets/safewatt_icon.png",
+    "default_popup": "/src/settingsMenu.html",
+    "default_area": "navbar"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["/src/scripts/content.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "/src/tensionAlert.html",
+        "/src/css/safewatt.css"
+      ],
+      "matches": ["<all_urls>"]
+    }
+  ]
+}
