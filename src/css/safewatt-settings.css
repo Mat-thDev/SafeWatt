@@ -1,0 +1,220 @@
+    :root {
+      --primary: oklch(55% 0.15 45);
+      --accent: oklch(70% 0.19 60);
+      --safe: oklch(75% 0.18 145);
+      --warning: oklch(85% 0.17 85);
+      --danger: oklch(65% 0.20 25);
+      --background: oklch(99% 0.005 90);
+      --surface: oklch(97% 0.01 90 / 0.8);
+      --text: oklch(10% 0.03 90);
+      --text-muted: oklch(55% 0.02 90);
+      --focus-ring: oklch(70% 0.19 60 / 0.4);
+      --hover-darken: oklch(62% 0.19 60);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      width: clamp(300px, 100%, 400px);
+      min-height: 400px;
+      background: linear-gradient(135deg, var(--accent), var(--primary));
+      color: var(--text);
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      /* padding: 1rem; */
+    }
+
+    .sw-container {
+      background: var(--surface);
+      backdrop-filter: blur(10px);
+      /* border-radius: 1rem; */
+      padding: 1.5rem;
+      box-shadow: 0 4px 20px oklch(0% 0 0 / 0.15);
+      max-width: 100%;
+      border: 1px solid oklch(100% 0 0 / 0.2);
+      animation: fadeIn 0.3s ease-out;
+    }
+
+    .sw-header {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.75rem;
+      margin-bottom: 1rem;
+    }
+
+    .sw-header > svg {
+      width: 28px;
+      height: 28px;
+      fill: var(--accent);
+      transition: transform 0.2s ease;
+    }
+
+    .sw-header > svg:hover {
+      transform: scale(1.1);
+    }
+
+    .sw-header > h1 {
+      font-size: clamp(1.5rem, 4.5vw, 1.75rem);
+      font-weight: 700;
+      color: var(--primary);
+    }
+
+    .sw-alert-info {
+      text-align: center;
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      margin-bottom: 1rem;
+      max-width: 90%;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .sw-success {
+      text-align: center;
+      background: var(--safe);
+      color: var(--background);
+      padding: 0.5rem 1rem;
+      border-radius: 2rem;
+      font-size: 0.85rem;
+      font-weight: 500;
+      margin-bottom: 1rem;
+      display: none;
+      animation: slideIn 0.3s ease-out;
+    }
+
+    .voltage-selection {
+      margin-bottom: 1.5rem;
+    }
+
+    .sw-label {
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--text);
+      margin-bottom: 0.5rem;
+      display: block;
+    }
+
+    .sw-select {
+      width: 100%;
+      height: 2.25rem;
+      border-radius: 0.5rem;
+      padding: 0.5rem;
+      font-size: 0.9rem;
+      font-weight: 500;
+      background: oklch(100% 0 0 / 0.2);
+      border: 1px solid var(--accent);
+      color: var(--text);
+      transition: all 0.2s ease;
+      appearance: none;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 24 24' stroke='%236b7280'%3E%3Cpath stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='M19 9l-7 7-7-7'/%3E%3C/svg%3E");
+      background-position: right 0.5rem center;
+      background-size: 1.2rem;
+      background-repeat: no-repeat;
+    }
+
+    .sw-select:focus {
+      outline: none;
+      border-color: var(--primary);
+      box-shadow: 0 0 0 3px var(--focus-ring);
+    }
+
+    .sw-button {
+      width: 100%;
+      padding: 0.75rem;
+      border-radius: 0.5rem;
+      background: var(--accent);
+      border: none;
+      color: var(--background);
+      font-size: 0.9rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .sw-button:hover {
+      background: var(--hover-darken);
+      transform: translateY(-2px);
+    }
+
+    .sw-button:focus {
+      outline: none;
+      box-shadow: 0 0 0 3px var(--focus-ring);
+    }
+
+    .sw-button:active {
+      transform: translateY(0);
+    }
+
+    .sw-info {
+      text-align: center;
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      margin-top: 1.5rem;
+    }
+
+    .sw-info > a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 500;
+      transition: color 0.2s ease;
+    }
+
+    .sw-info > a:hover {
+      color: var(--primary);
+      text-decoration: underline;
+    }
+
+    .sw-footer {
+      text-align: center;
+      font-size: 0.75rem;
+      color: var(--text-muted);
+      margin-top: 1.5rem;
+      opacity: 0.8;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes slideIn {
+      from { opacity: 0; transform: translateY(-10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @media (max-width: 340px) {
+      .sw-container {
+        padding: 1rem;
+      }
+      .sw-header > h1 {
+        font-size: 1.25rem;
+      }
+    }
+
+    @media (prefers-contrast: high) {
+      :root {
+        --text: oklch(0% 0 0);
+        --background: oklch(100% 0 0);
+        --surface: oklch(95% 0 0 / 0.9);
+      }
+      .sw-select {
+        background: oklch(100% 0 0);
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .sw-button, .sw-select, .sw-container, .sw-success, .sw-header > svg {
+        transition: none;
+        animation: none;
+      }
+    }

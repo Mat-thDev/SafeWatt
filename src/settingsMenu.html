@@ -5,7 +5,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>SafeWatt - Ajustes</title>
-  <link rel="stylesheet" href="./css/safewatt.css">
+  <link rel="stylesheet" href="./css/safewatt-settings.css">
   <script src="./scripts/saveSettings.js" defer></script>
 </head>
 
@@ -16,24 +16,24 @@
     <!-- Header -->
     <div class="sw-header">
       <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-          d="M13 10V3L4 14h7v7l9-11h-7z"></path>
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path>
       </svg>
       <h1>SafeWatt</h1>
     </div>
 
-    <!-- Description -->
-    <p class="sw-alert-info text-center">
-      Configure a tensão da sua região para receber alertas precisos sobre produtos elétricos. Escolha a sua voltagem abaixo.
+    <!-- Descrição -->
+    <p class="sw-alert-info">
+      Configure a tensão da sua região para receber alertas precisos sobre produtos elétricos. Escolha a sua voltagem
+      abaixo.
     </p>
 
-    <!-- Success Message -->
+    <!-- Alertas -->
     <div id="savedConfirmation" class="sw-success">
       Tensão salva com sucesso!
     </div>
 
-    <!-- Voltage Selection -->
-    <div class="mb-6">
+    <!-- Seleção de Voltagem -->
+    <div class="voltage-selection">
       <label for="tensao" class="sw-label">Tensão da sua região</label>
       <select id="tensao" class="sw-select">
         <option value="110">110/127V</option>
@@ -41,13 +41,12 @@
       </select>
     </div>
 
-    <!-- Save Button -->
+    <!-- Salvar -->
     <button id="salvar" class="sw-button sw-button-primary">Salvar Configuração</button>
 
     <!-- Info -->
     <div class="sw-info">
-      <p>SafeWatt protege você ao comprar produtos elétricos, alertando sobre tensões incompatíveis.</p>
-      <a href="https://x.ai/safewatt-help" target="_blank" rel="noopener noreferrer">Saiba mais</a>
+      <p>SafeWatt protege você ao comprar produtos elétricos, alertando sobre tensões incompatíveis. <a href="https://x.ai/safewatt-help" target="_blank" rel="noopener noreferrer">Saiba mais</a></p>
     </div>
 
     <!-- Footer -->

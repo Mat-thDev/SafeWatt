@@ -2,7 +2,7 @@
   "manifest_version": 3,
   "name": "SafeWatt",
   "description": "Analisa páginas de produtos e alerta sobre tensão incompatível.",
-  "version": "1.0.0",
+  "version": "1.2.5",
   "permissions": [
     "storage",
     "scripting"
@@ -26,7 +26,7 @@
     {
       "resources": [
         "/src/tensionAlert.html",
-        "/src/css/safewatt.css"
+        "/src/css/safewatt-modal.css"
       ],
       "matches": ["<all_urls>"]
     }
